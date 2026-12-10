@@ -6,7 +6,7 @@
 #########################
 
 # Initialize autoconf & define package name, version and bug-report address
-AC_INIT(paraver-kernel, 1.0, tools@bsc.es)
+AC_INIT([paraver-kernel],[4.13.2],[tools@bsc.es])
 
 # Safety check to ensure that the directory told with `--srcdir` contains the source code
 AC_CONFIG_SRCDIR(src/)
@@ -25,6 +25,7 @@ AX_PROG_WITH_DEBUG_LEVEL
 AM_CFLAGS="$CPPFLAGS_DEBUG_LEVEL $AM_CFLAGS"
 AM_CXXFLAGS="$CPPFLAGS_DEBUG_LEVEL $AM_CXXFLAGS"
 
+#AC_CANONICAL_HOST
 
 #############################
 #    Checks for programs    #
@@ -33,8 +34,9 @@ AM_CXXFLAGS="$CPPFLAGS_DEBUG_LEVEL $AM_CXXFLAGS"
 test "x$prefix" = xNONE && prefix=$ac_default_prefix
 
 # Search for libtool support
-AC_LIBTOOL_WIN32_DLL
-AM_PROG_LIBTOOL
+#AC_LIBTOOL_WIN32_DLL
+#AM_PROG_LIBTOOL
+LT_INIT
 
 : ${CFLAGS=""}
 : ${CXXFLAGS=""}
@@ -88,4 +90,5 @@ AC_SUBST([AM_CFLAGS])
 AC_SUBST([AM_CXXFLAGS])
 AC_SUBST([AM_LDFLAGS])
 
-AC_OUTPUT([Makefile src/Makefile api/Makefile include/Makefile utils/Makefile utils/include/Makefile utils/src/Makefile])
+AC_CONFIG_FILES([Makefile src/Makefile api/Makefile include/Makefile utils/Makefile utils/include/Makefile utils/src/Makefile])
+AC_OUTPUT

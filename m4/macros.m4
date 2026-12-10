@@ -3,7 +3,7 @@
 AC_DEFUN([AX_PROG_ENABLE_DEPENDENCIES_AWARE_INSTALL],
 [
    AC_ARG_ENABLE(dependencies_aware_install,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--enable-dependencies-aware-install],
          [In the install phase, some execution scripts extend LD_LIBRARY_PATH to include path to dependent libs before calling binaries (default: disabled)]
       ),
@@ -21,7 +21,7 @@ AC_DEFUN([AX_PROG_ENABLE_DEPENDENCIES_AWARE_INSTALL],
 AC_DEFUN([AX_PROG_ENABLE_EXTENDED_OBJECTS],
 [
    AC_ARG_ENABLE(extended_objects,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--enable-extended-objects],
          [Enable extra number of objects (default: disabled)]
       ),
@@ -41,7 +41,7 @@ AC_DEFUN([AX_PROG_ENABLE_EXTENDED_OBJECTS],
 AC_DEFUN([AX_PROG_ENABLE_OMPSS],
 [
    AC_ARG_ENABLE(ompss,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--enable-ompss],
          [Enable OmpSs parallel version (default: disabled)]
       ),
@@ -63,7 +63,7 @@ AC_DEFUN([AX_PROG_ENABLE_OMPSS],
 AC_DEFUN([AX_PROG_ENABLE_OPENMP],
 [
    AC_ARG_ENABLE(openmp,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--enable-openmp],
          [enable OpenMP parallel version (default: disabled)]
       ),
@@ -87,7 +87,7 @@ AC_DEFUN([AX_PROG_WITH_EXTRAE],
    AC_REQUIRE([AX_PROG_ENABLE_OPENMP])
 
    AC_ARG_WITH(extrae,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--with-extrae@<:@=DIR@:>@],
          [specify extrae library base install directory. (default: none; if no parameter DIR given: /usr/local) ]
       ),
@@ -136,7 +136,7 @@ AC_DEFUN([AX_PROG_WITH_EXTRAE],
 AC_DEFUN([AX_PROG_WITH_OTF2],
 [
    AC_ARG_WITH(otf2,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--with-otf2@<:@=DIR@:>@],
          [specify OTF2 base install directory (default: none; if no DIR parameter given: /usr/local)]
       ),
@@ -166,7 +166,7 @@ AC_DEFUN([AX_PROG_WITH_OTF2],
 AC_DEFUN([AX_PROG_WITH_DEBUG_LEVEL],
 [
    AC_ARG_WITH(debug-level,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--with-debug-level@<:@=MODE@:>@],
          [select debug level between "release", "debug" or "none" (default: "none")]
       ),
@@ -202,7 +202,7 @@ AC_DEFUN([AX_PROG_WITH_DEBUG_LEVEL],
 AC_DEFUN([AX_PROG_ENABLE_MINGW],
 [
    AC_ARG_ENABLE(mingw,
-      AC_HELP_STRING(
+      AS_HELP_STRING(
          [--enable-mingw],
          [enable flags for MinGw environment (default: disabled)]
       ),
